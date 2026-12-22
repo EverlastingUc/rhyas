@@ -1,2 +1,70 @@
-# rhyas
-RHYAS theoretical framework archive, reconciled mathematical audit, and 59-formula reference.
+# RHYAS Research Archive & Mathematical Audit
+
+> **Scientific Status:** Speculative theoretical research framework — **not** established physics.
+> **Primary Verdict:** The archived notes do **not** mathematically prove RHYAS, a dynamical Near-Singularity Transition (NST), a regular black-hole interior, or a BH → NST → STT → JAR → WH sequence as physical laws. They **do** establish several standard identities, conditional mathematical derivations, a completed negative result (radial EH discretization alone does not remove the $r=0$ singularity), and concrete algebraic/dimensional corrections to earlier drafts.
+
+---
+
+## Why This Repository Exists
+
+This repository consolidates, cross-checks, and reconciles **9 source documents** spanning August–October 2026:
+
+| Date / Role | Source Document | Notes on Reconciliation |
+| --- | --- | --- |
+| **14 Oct 2026 (Authoritative Audit)** | `RHYAS_Complete_Research_and_Mathematical_Audit.docx` | Latest claim-by-claim verdict (18 checks), corrections, and 59-formula catalog |
+| **14 Oct 2026 (Presentation)** | `RHYAS_Complete_Research_Presentation_Final.pptx` | 45-slide audit summary + formula reference |
+| **14 Oct 2026 (Catalog)** | `RHYAS_Formula_Catalog.docx` | Full 59-formula index and proof checks |
+| **6 Oct 2026 (Master Dossier)** | `RHYAS_COMPLETE_MASTER_RESEARCH_DOSSIER_1M_PLUS (4).txt` | Deduplicated; boilerplate audit cards/checklists stripped |
+| **3 Oct 2026 (A–Z Archive)** | `RHYAS_Master_AZ_NotebookLM (3).txt` | Reconciled against Oct 14 audit corrections |
+| **Grand Derivation** | `RHYAS_Grand_R1_NST_Derivation (2).txt` | R1 / RSF derivation; superseded where audit corrected algebra/signs |
+| **23 Aug 2026 (Early Notes)** | `Everlasting_Theory_Notes_2026-08-23.txt` | Infinite-speed paradox, $V_E$, Ever's Constant, Quatratium, 4D box |
+| **Research Dump** | `Rhyas_Complete_Research_Dump (1).txt` | Early Eilen concept, collisions, stars, SR/GR notes, Cosmo Branches |
+| **Study Guide** | `rhyas_questions_and_answers.txt` | Reconciled in `docs/07-faq-and-roadmap.md` to remove overclaims |
+
+Whenever an older note conflicts with the **14 October 2026 Mathematical Audit**, the audited correction takes precedence and the discrepancy is preserved in [`docs/06-mathematical-audit-and-corrections.md`](docs/06-mathematical-audit-and-corrections.md).
+
+---
+
+## Executive Verdict Summary
+
+| Claim / Component | Verdict | Short Reason |
+| --- | --- | --- |
+| RHYAS core ($X_{n+1} = \Phi(X_n, \Delta\tau_n)$) | **NOT ESTABLISHED** | General discrete-update notation, not a unique physical law |
+| Ever's Speed Limit ($V_E$) | **NOT DERIVED** | $\Delta t \ge d/V_E$ follows only if $V_E$ is assumed |
+| Zero-duration limit ($d/\Delta t \to +\infty$) | **PROVED AS A LIMIT** | Valid for $d>0, \Delta t \to 0^+$; exact $d/0$ is undefined |
+| Auxiliary discrete particle action | **FAILS AS WRITTEN** | Dimensional mismatch fixed by einbein $e_n$ ($[e_n]=T/M$) |
+| Continuum spherical GR baseline | **PROVED CONDITIONALLY** | Recovers Schwarzschild under stated symmetry & boundary rules |
+| Discrete radial EH recurrence ($1 - D/n$) | **FAILS AS AN NST PROOF** | Correct branch is $B_n = 1 - D/(n-1)$ ($n \ge 2$); still singular |
+| $\chi = \ell_P^4 K$ & $\chi=1$ trigger radius | **MATH PROVED; TRIGGER NOT** | $\chi$ is dimensionless; $\chi=1$ is an imposed threshold |
+| Pure $R^2$ correction on Schwarzschild | **NO EFFECT** | Vanishes on Ricci-flat ($R_{\mu\nu}=0, R=0$) background |
+| Rational RSF $F(K) = \frac{\alpha \ell_P^2 K}{1 + \beta \ell_P^4 K}$ | **FUNCTIONAL FACTS PROVED** | Bounded as $K \to +\infty$ ($\beta>0$), pole at $K=-1/(\beta\ell_P^4)$; does **not** bound $K$ |
+| Covariant R1 field equation | **CONDITIONAL DERIVATION** | Follows from $L = R + F(K)$ (Padmanabhan 2011); global core unsolved |
+| Constant-curvature R1 branch | **CONDITIONAL ALGEBRA** | No positive-$R$ root for $\alpha,\beta>0$; negative-$R$ needs $\alpha \ge 8\sqrt{2\beta}/3$ |
+| Regular-center $K$ series ($r^2$ term) | **CORRECTED** | $a_2^2 b_2$ coefficient is **$32$**, not $16$ |
+| Regular mass profile $m(r)=Mr^3/(r^3+a^3)$ | **ANSATZ ONLY** | Finite $\rho(0)$ and $K(0)$, not solved from vacuum/R1 equations |
+| BH → NST → STT → JAR → WH | **NOT ESTABLISHED** | No operational definitions, dynamics, or matching conditions |
+| SByZ entropy & mock theta count | **NOT ESTABLISHED** | Quotient count needs explicit state space; $I_{\text{NST}}=0 \not\Rightarrow \Omega=1$ |
+| Information conservation / no-signaling | **CONDITIONAL IDENTITY** | Unitary evolution preserves norm/spectrum; black-hole unitarity unproven |
+| Ever's Constant $E_E = G\hbar/c^5$ | **FAILS AS ASSIGNED** | Has units $T^2 = t_P^2$, **not** energy ($E_P = \sqrt{\hbar c^5/G}$) |
+| Quatratium, Line of Finity, scalar waves | **NOT FORMALIZED** | No axioms/equations; Tesla scalar waves are not established FTL physics |
+
+---
+
+## Repository Structure
+
+```text
+rhyas/
+├── README.md                                       # Master synthesis & verdict table
+└── docs/
+    ├── 01-foundations-and-history.md               # RHYAS, Eilen, collisions, stars, paradoxes, Quatratium
+    ├── 02-relativity-gr-and-discretization.md      # SR, einbein action, spherical GR, corrected recurrence
+    ├── 03-r1-rsf-and-black-hole-program.md         # χ, R², RSF, R1 equation, center expansion, NST/STT/JAR
+    ├── 04-entropy-information-and-constants.md     # SByZ, Bekenstein-Hawking, unitarity, Ever's Constant
+    ├── 05-formula-catalog.md                       # Complete reconciled 59-formula reference
+    ├── 06-mathematical-audit-and-corrections.md    # Old vs. Audited ledger, failure modes, research contract
+    └── 07-faq-and-roadmap.md                       # Reconciled Q&A + 8 proof obligations & 20-step R1 path
+```
+
+## Key Reference
+
+- Padmanabhan, T. *"Some Aspects of Field Equations in Generalised Theories of Gravity."* Physical Review D 84, 124041 (2011), [arXiv:1109.3846](https://arxiv.org/abs/1109.3846).
