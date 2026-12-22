@@ -1,0 +1,46 @@
+# 07 — Reconciled Q&A & Minimum Proof Roadmap
+
+> **Note:** Earlier study notes (`rhyas_questions_and_answers.txt`) occasionally stated hypotheses as settled facts (e.g., *"$\chi \sim 1$ triggers NST"* or *"bijective STT guarantees no erasure"*). Every answer below has been reconciled with the **14 October 2026 Mathematical Audit**.
+
+---
+
+## 1. Selected Reconciled Q&A
+
+**Q: Does RHYAS prove that infinite speed is forbidden?**
+No. For $d>0$, $d/\Delta t \to +\infty$ as $\Delta t \to 0^+$, and exact $d/0$ is undefined. Excluding zero-duration physical transitions requires an independent physical postulate or derived law.
+
+**Q: Does $\chi = \ell_P^4 K \sim 1$ dynamically trigger NST?**
+Not yet proven. $\chi$ is dimensionless and $r_\chi = 12^{1/6}\ell_P^{2/3}r_s^{1/3}$ is a classical-background scale estimate — **not** a derived transition radius.
+
+**Q: Why did ordinary radial discretization of Einstein-Hilbert fail to resolve the singularity?**
+The corrected discrete recurrence $B_n = 1 - D/(n-1)$ ($n \ge 2$) still converges to the singular Schwarzschild branch ($K \propto r^{-6}$). A finite cutoff hides $r=0$ from the grid without changing the field equations.
+
+**Q: Why doesn't an $R^2$ term fix Schwarzschild?**
+Schwarzschild vacuum is Ricci-flat ($R_{\alpha\beta}=0, R=0$), so the $R^2$ Euler-Lagrange correction vanishes identically while $K = 12 r_s^2/r^6$ diverges.
+
+**Q: Does the rational RSF $F(K) = \alpha\ell_P^2 K/(1+\beta\ell_P^4 K)$ bound curvature $K$?**
+No. It bounds the Lagrangian term $F(K)$ for $K \to +\infty$ ($\beta>0$), but the metric equations govern $K$. Schwarzschild is a counterexample where $F(K)$ stays finite while $K$ diverges.
+
+**Q: Does $I_{\text{NST}} = 0$ imply zero SByZ entropy ($S_{\text{SByZ}} = 0$)?**
+No. $S = k_B \ln \Omega = 0 \iff \Omega = 1$. Without an equation relating $I_{\text{NST}}$ to $\Omega$, zero entropy does not follow.
+
+**Q: Does quantum entanglement or "Tesla scalar waves" allow FTL messaging ($V_E > c$)?**
+No. Standard quantum mechanics satisfies the no-signaling theorem, and "Tesla scalar waves" have no accepted empirical or standard mathematical basis.
+
+**Q: What are the three core unresolved RHYAS questions?**
+1. `1 RHYAS = ?` (exact primitive quantity and normalization)
+2. $\chi_{\text{NST}} = ?$ (derived transition threshold, if one exists)
+3. $S_{\text{RHYAS}} = ?$ (complete, ghost-free, well-posed gravitational action)
+
+---
+
+## 2. Minimum 8 Proof Obligations for a Positive RHYAS/NST Result
+
+1. State a complete action with consistent units, fields, parameter domain, boundary terms, and one fixed Riemann-sign convention.
+2. Derive and independently cross-check the full metric field equations (covariant vs. symmetry-reduced variation), including all derivative terms from $F(K)$.
+3. Reduce to the spherical ansatz $(A(r), B(r))$ without discarding equations or forcing $A=B$.
+4. Establish local existence of a regular-center branch and satisfy every independent field equation order by order.
+5. Solve or rigorously bound the global boundary-value / shooting problem connecting the core to an asymptotically flat Schwarzschild-like exterior.
+6. Prove curvature invariants ($R, K$) stay finite throughout, and verify horizon regularity, stability, and absence of poles/ghosts.
+7. Define NST, STT, and JAR operationally and derive their transition conditions dynamically.
+8. Specify Hilbert/state spaces, evolution map, SByZ equivalence relation, and a calculable microscopic degeneracy $\Omega_{\text{SByZ}}$ for any entropy/information claim.
