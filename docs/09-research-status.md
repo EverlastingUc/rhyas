@@ -1,4 +1,4 @@
-# Research status and source register — 2026-12-30
+# Research status and source register — 2026-12-31
 
 Authority order: the December R1-CENTER-02 checkpoint supersedes the November R1-CENTER-01 numerical example and extends its local analysis; the October mathematical audit supersedes older conflicting assertions; early archives remain useful for history. Duplicate copies with the same title family are not counted as additional research achievements. This register references the principal document families identified in the research archive, not a claim that each uploaded copy was independently audited. The complete 1.22-million-character dossier is a research archive, not a verified proof.
 
@@ -91,6 +91,23 @@ No claim of a validated theory or of a singularity-free physical black hole foll
 - [x] Conditional leading photon-sphere and shadow shifts on the order-reduced exterior computed.
 - [ ] Full nonlinear center-to-exterior solution and geodesic completeness, including exceptional and horizon continuation.
 - [ ] Dynamical NST, independent RHYAS primitive, STT/JAR dynamics, microscopic entropy and quantum information.
-- [ ] Revised physically viable action or justified EFT interpretation, independent peer verification and empirical testing.
+- [x] Revised candidate action selected (R2); initial flat spectrum gate checked. This does not establish full physical viability.
+- [ ] Justified strong-field physical/EFT regime, independent peer verification and empirical testing.
 
 The mathematical conclusions include a failure of the intended physical R1 stability gate, not a proof for or against singularities in all gravitational models.
+
+## R2-DESIGN-01 (31 December 2026)
+
+See [full R2 research report](11-r2-design-01.md). R2 is an EsGB candidate with an added canonical scalar, not a claimed fundamental proof.
+
+- [x] Action, units and assumptions defined.
+- [x] Flat-background linear spectrum: two tensor polarizations, one canonical scalar; no R1 massive spin-2 ghost pole.
+- [x] Exact GR vacuum branch for phi=0, including its existing singular solutions.
+- [x] Linear Schwarzschild scalarization onset computed by Galerkin and shooting; massless q≈0.7256128493.
+- [x] Exact static reduction, formal centre recurrence and determinant, necessary nonextremal horizon constraints, exact constant-scalar de Sitter example.
+- [x] Seven static IVP tests (two flat controls, four nontrivial parameter choices and one repeat); no nontrivial global solution found.
+- [ ] Prove convergence/classify exceptional centre jets; full global BVP or collapse evolution and horizon crossing.
+- [ ] Coupled curved-background stability/hyperbolicity and admissible parameter regime.
+- [ ] Invariant dynamical NST and STT/JAR evolution.
+- [ ] RHYAS primitive, SByZ microscopic entropy and information map.
+- [ ] Phenomenology, EFT validity, independent verification and observational tests.

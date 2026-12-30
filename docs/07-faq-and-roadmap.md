@@ -52,3 +52,7 @@ Obligations 2–4 have been addressed **locally within the static spherical cand
 ## 4. Extra Hard checkpoint R1-CENTER-03
 
 Read [the global and stability verdict](10-r1-center-03-extra-hard-verdict.md). The exact R1 action fails the requested ordinary ghost/tachyon-free linear stability criterion. Global centre-to-exterior matching is unresolved, despite a finite numerical scan and a conditional order-reduced exterior result. A revised or explicitly limited model is needed before claiming a physically viable NST/JAR mechanism.
+
+## 5. R2 design checkpoint (31 December 2026)
+
+[R2-DESIGN-01](11-r2-design-01.md) defines a scalar–Gauss–Bonnet alternative and resolves the specific extra flat spin-2 pole of R1 on the selected vacuum. A numerical scalarization onset is not a dynamical NST. The next proof obligations are formal-centre convergence, a global regular black-hole solution (or horizon-penetrating collapse), curved-background hyperbolicity and stability, and only then a derived transition and quantum information model. The constant-scalar singular GR branch remains among R2's solutions.

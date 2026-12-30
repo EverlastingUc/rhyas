@@ -82,3 +82,7 @@ $$G^t_t = 3b_2 + 5b_4 r^2 + O(r^4), \qquad G^r_r = 2a_2 + b_2 + (4a_4 + 2a_2 b_2
 ## 9. R1-CENTER-03 viability result
 
 The [Extra Hard checkpoint](10-r1-center-03-extra-hard-verdict.md) derives a nonzero Ricci-flat trace, the exact static highest-jet rank factor, conditional order-reduced exterior corrections, a numerical continuation audit, and the flat-background ghost/tachyon obstruction. This supersedes any suggestion that local regularity alone makes R1 physically viable. No global R1 black hole or dynamical NST has been established.
+
+## 10. Successor candidate R2
+
+[Read R2-DESIGN-01](11-r2-design-01.md). R2 uses a canonical scalar coupled to the four-dimensional Gauss–Bonnet invariant rather than the R1 rational function of Kretschmann curvature. This is a separate candidate, not a retroactive correction to R1 or proof of NST/JAR.

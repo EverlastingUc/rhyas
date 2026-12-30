@@ -1,0 +1,7 @@
+GB divergence and all three reduced Euler equations: exact symbolic equality
+Schwarzschild and constant-curvature invariant checks: passed
+All-order recurrence determinant factored; n=2 and n=3 direct checks passed
+example centre jet determinant factor: 0.9279316418260061
+exact constant-scalar de Sitter branch verified
+nonextremal horizon leading conditions and zero-potential slope polynomial: verified
+normal-form direct reduced Euler residuals: [-1.3877787807814457e-17, 0.0, 0.0]

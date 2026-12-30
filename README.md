@@ -81,9 +81,14 @@ rhyas/
     ├── 07-faq-and-roadmap.md                       # Reconciled Q&A and minimum proof obligations
     ├── 08-r1-center-02-hard-checkpoint.md           # December local existence and recurrence audit
     ├── 09-research-status.md                      # Remaining work, source register, phase status
-    └── 10-r1-center-03-extra-hard-verdict.md       # Global continuation and negative stability result
+    ├── 10-r1-center-03-extra-hard-verdict.md       # Global continuation and negative stability result
+    └── 11-r2-design-01.md                         # New EsGB candidate and validation
 ```
 
 ## Key Reference
 
 - Padmanabhan, T. *"Some Aspects of Field Equations in Generalised Theories of Gravity."* Physical Review D 84, 124041 (2011), [arXiv:1109.3846](https://arxiv.org/abs/1109.3846).
+
+## R2 research branch (31 December 2026)
+
+[R2-DESIGN-01](docs/11-r2-design-01.md) introduces a scalar–Gauss–Bonnet candidate after the R1 exact-action instability verdict. Its flat-background linear spectrum, exact constant-scalar GR branch, reduced equations, scalarization threshold, formal regular-centre recurrence, nonextremal horizon conditions and exact de Sitter example are documented and checked. Seven static IVP runs did not yield a nontrivial global regular black hole. Strong-field stability, dynamical NST/JAR and information preservation remain unproved. This is an adaptation of known EsGB theory, not a new established law. R1 results remain preserved.
