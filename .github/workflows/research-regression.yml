@@ -32,5 +32,7 @@ jobs:
         run: python -m pip install -r research/r2-easy-01/requirements.txt
       - name: Run numerical and symbolic regressions
         run: python research/r2-easy-01/test_research.py
+      - name: Run R2 medium regression checks
+        run: python research/r2-medium-01/test_medium.py
       - name: Reproduce diagnostic graphs
         run: python research/r2-easy-01/plot_diagnostics.py

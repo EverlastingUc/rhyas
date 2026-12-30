@@ -124,3 +124,16 @@ See [full R2 research report](11-r2-design-01.md). R2 is an EsGB candidate with 
 - [x] Research-literature comparison with source links and limits.
 
 Next tier remains open: extended parameter simulations, regular-centre convergence, further horizon validation, curvature/threshold relations and conditional observables. Global solution, curved-background stability, derived transition dynamics, quantum preservation and independent validation remain open.
+
+## R2-MEDIUM-01 checkpoint (31 December 2026)
+
+[Research report](13-r2-medium-01.md).
+
+- [x] Extended 60-combination centre-root grid and 107 actual IVPs, including extensions to target 1000 and refinements; no global black-hole solution.
+- [x] Ordinary nondegenerate-centre holomorphic existence proved; formal recurrence upgraded. Multiple-root exceptional cases remain open.
+- [x] Nonextremal horizon necessary slope polynomial/discriminant and ten examples verified.
+- [x] Scalar onset mass monotonicity, seven critical mass crossings and curvature diagnostics.
+- [x] Eighteen conditional linear spectral cases; GR branch photon sphere and conditional Wald entropy.
+- [x] 13 new and 18 previous local test methods passed; formula catalogue expanded to 100 entries.
+
+Hard: global boundary or collapse solution, strong-field hyperbolicity and stability, invariant dynamical NST/STT/JAR. Extra Hard: fundamental RHYAS definition, rigorous singularity-resolution claim, quantum-information dynamics, independent validation. The previous convergence-open note now applies only to exceptional or other branches not covered by the theorem.

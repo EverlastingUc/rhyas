@@ -194,3 +194,7 @@ Background literature (known theory, not a claimed RHYAS discovery):
 - J. L. Ripley and F. Pretorius, *Scalarized Black Hole dynamics in Einstein dilaton Gauss-Bonnet Gravity*, Phys. Rev. D 101, 044015 (2020), https://arxiv.org/abs/1911.11027 .
 - W. E. East and J. L. Ripley, *Dynamics of spontaneous black hole scalarization and mergers in Einstein-scalar-Gauss-Bonnet gravity*, Phys. Rev. Lett. 127, 101102 (2021), https://arxiv.org/abs/2105.08571 .
 - B. Kleihaus, J. Kunz and P. Kanti, *Particle-like ultracompact objects in Einstein-scalar-Gauss-Bonnet theories*, Phys. Lett. B 804, 135401 (2020), https://arxiv.org/abs/1910.02121 .
+
+## Follow-up: R2-MEDIUM-01 (31 December 2026)
+
+The earlier open question of formal-centre convergence is resolved for the ordinary nondegenerate roots in [R2-MEDIUM-01](13-r2-medium-01.md), where a holomorphic local solution is established via an analytic Fuchsian system and nonresonance. Exceptional roots, general global matching, and curved-background stability are still open. See that report for the extended numerical scans and conditional spectral predictions.

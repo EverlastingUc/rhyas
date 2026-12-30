@@ -60,3 +60,7 @@ Read [the global and stability verdict](10-r1-center-03-extra-hard-verdict.md). 
 ## 6. R2 easy tier
 
 [Operational labels and regression checkpoint](12-r2-easy-01.md) now specify covariant sphere diagnostics, proposed detection/transition criteria and falsifiable evidence gates. A numerical curvature crossing, local negative effective scalar mass or static solver cutoff does not demonstrate NST. Proposed definitions are not proof obligation 7's requested dynamical derivation. The six maintenance tasks are complete; the medium research tier is next.
+
+## 7. R2 medium tier
+
+[R2-MEDIUM-01](13-r2-medium-01.md) proves local analytic existence at a specified ordinary nondegenerate centre root. It does not prove global regularity. Extended static integrations, horizon admissibility and conditional Schwarzschild scalar mode predictions are recorded. The Hard-tier requirements are global connection or collapse, strong-field well-posedness/stability and derived NST/JAR dynamics. Extra Hard quantum and empirical obligations remain open.

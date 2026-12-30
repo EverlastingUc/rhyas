@@ -76,14 +76,15 @@ rhyas/
     ├── 02-relativity-gr-and-discretization.md      # SR, einbein action, spherical GR, corrected recurrence
     ├── 03-r1-rsf-and-black-hole-program.md         # χ, R², RSF, R1 equation, center expansion, NST/STT/JAR
     ├── 04-entropy-information-and-constants.md     # SByZ, Bekenstein-Hawking, unitarity, Ever's Constant
-    ├── 05-formula-catalog.md                       # 91 numbered formulas (legacy 59 plus R1/R2 additions)
+    ├── 05-formula-catalog.md                       # 100 numbered formulas (legacy 59 plus R1/R2 additions)
     ├── 06-mathematical-audit-and-corrections.md    # Old vs. Audited ledger, failure modes, research contract
     ├── 07-faq-and-roadmap.md                       # Reconciled Q&A and minimum proof obligations
     ├── 08-r1-center-02-hard-checkpoint.md           # December local existence and recurrence audit
     ├── 09-research-status.md                      # Remaining work, source register, phase status
     ├── 10-r1-center-03-extra-hard-verdict.md       # Global continuation and negative stability result
     ├── 11-r2-design-01.md                         # New EsGB candidate and validation
-    └── 12-r2-easy-01.md                           # Comparison, diagnostics, tests and literature
+    ├── 12-r2-easy-01.md                           # Comparison, diagnostics, tests and literature
+    └── 13-r2-medium-01.md                         # Local existence, scans and linear predictions
 ```
 
 ## Key Reference
@@ -105,3 +106,7 @@ python -m pip install -r research/r2-easy-01/requirements.txt
 python research/r2-easy-01/test_research.py
 python research/r2-easy-01/plot_diagnostics.py
 ```
+
+## R2 medium-tier checkpoint (31 December 2026)
+
+[R2-MEDIUM-01](docs/13-r2-medium-01.md) establishes a conditional analytic local centre existence theorem for nondegenerate R2 roots using the Briot–Bouquet nonresonance criterion, upgrades numerical starts to fourth order, and records 107 actual IVPs across the new grid and extensions. No nontrivial global regular black hole was obtained. Necessary horizon slopes, spectral onset mass dependence and conditional scalar-growth rates are documented. The formula catalog now contains 100 entries; all 13 new and 18 previous local regression methods passed. Hard nonlinear global/stability/NST/JAR problems remain open.

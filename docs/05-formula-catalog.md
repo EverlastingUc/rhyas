@@ -1,4 +1,4 @@
-# 05 — Reconciled Formula Catalog (91 entries)
+# 05 — Reconciled Formula Catalog (100 entries)
 
 Consolidated from the **14 October 2026** `RHYAS_Formula_Catalog.docx` and `RHYAS_Complete_Research_Presentation_Final.pptx` (slides 26–45). Status labels preserve what is standard, conditional, corrected, or still open.
 
@@ -126,3 +126,19 @@ The original 01–59 numbering remains unchanged. These additions are sourced fr
 | 91 | Null Raychaudhuri | $d\theta/d\lambda=-\theta^2/2-\sigma_{ab}\sigma^{ab}-R_{ab}k^ak^b$ | Affine twist-free null congruence; under smooth defocusing, negative integrated null convergence is necessary |
 
 Rows 77–78 are linear exterior results; 81–87 are local/formal or conditional equations. No row proves a global regular black hole, NST, JAR, or quantum-information preservation.
+
+## R2 medium research additions (92–100)
+
+From [R2-MEDIUM-01](13-r2-medium-01.md); the prior rows retain their historical scopes.
+
+| # | Name | Formula | Status |
+| --- | --- | --- | --- |
+| 92 | Regular centre variables | $x=r^2,\ B=1+xb,\ \phi'=rz,\ H=rh,\ d=D/r$ | Exact change of variables |
+| 93 | Centre derivative block | $\det M_0=-4\Delta/t,\ \Delta=t^2+64abF^2t-16b^2F^2$ | Exact, ordinary centre |
+| 94 | Analytic centre eigenvalues | $\mathrm{Spec}(G_Y)=(-3/2,-3/2,0)$ | Briot–Bouquet nonresonance if t and Delta are nonzero; local analytic existence |
+| 95 | Exceptional-root relation | $P'(t)+3t\Delta/4=3P(t)/t$ | Ordinary reduced centre polynomial, multiple roots equivalent to Delta=0 |
+| 96 | General nonextremal horizon slope | $N^2(16F^2y-4Fh)+(V_1h^3-4FV_0h)D_h^2-8FND_h-Nh^3yD_h=0;\ N=1-h^2V_0/2,\ D_h=h+2Fy$ | Necessary, nondegenerate horizon |
+| 97 | Mass threshold monotonicity | $q_{\rm crit}(\mu_2)-q_{\rm crit}(\mu_1)\geq \tfrac43(\mu_2^2-\mu_1^2)$ | Linear Schwarzschild first scalar threshold, larger mass domain included |
+| 98 | Fixed-coupling critical mass | $s=M/(\sqrt\eta\ell_P),\ \nu=m\sqrt\eta\ell_P,\ s^{-2}=q_{\rm crit}(\nu s)$ | Conditional scalar spectral onset, not NST |
+| 99 | Scalar instability time | $\gamma M=\sqrt{-\omega^2 M^2},\ \tau=GM_{\rm phys}/[c^3(\gamma M)]$ | Conditional growing linear mode only |
+| 100 | R2 Wald entropy | $S_W=k_B\pi(h^2+4f(\phi_h))/\ell_P^2$ | Stationary spherical bifurcate horizon; geometric entropy, not microstate map |

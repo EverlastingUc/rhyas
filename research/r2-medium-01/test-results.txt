@@ -1,0 +1,21 @@
+test_exact_de_sitter_coefficients (__main__.CentreTests.test_exact_de_sitter_coefficients) ... ok
+test_independent_normal_form (__main__.CentreTests.test_independent_normal_form) ... ok
+test_quartic_residual_improves (__main__.CentreTests.test_quartic_residual_improves) ... ok
+test_root_polynomial_archive (__main__.CentreTests.test_root_polynomial_archive) ... ok
+test_symbolic_determinants (__main__.CentreTests.test_symbolic_determinants) ... ok
+test_horizon_polynomial_examples (__main__.HorizonTests.test_horizon_polynomial_examples) ... ok
+test_zero_potential_and_gr (__main__.HorizonTests.test_zero_potential_and_gr) ... ok
+test_flat_control (__main__.ScanTests.test_flat_control) ... ok
+test_preserve_all_scan_outcomes (__main__.ScanTests.test_preserve_all_scan_outcomes) ... ok
+test_refined_reference_solution (__main__.ScanTests.test_refined_reference_solution) ... ok
+test_growth_estimate (__main__.SpectrumTests.test_growth_estimate) ... ok
+test_mass_threshold (__main__.SpectrumTests.test_mass_threshold) ... ok
+test_recorded_spectral_convergence (__main__.SpectrumTests.test_recorded_spectral_convergence) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.415s
+
+OK
+quadratic coefficients: [F*h*(-16*F**2*V + 4*F*V1*h**2 + V*h**4 - 2*h**2), h**2*(8*F**2*V**2*h**2 - 48*F**2*V + 8*F*V1*h**2 + V*h**4 - 2*h**2)/2, -h*(F*V**2*h**4 - 4*F*V*h**2 + 12*F - V1*h**4)]
+discriminant: h**2*(V*h**2 - 2)**2*(64*F**4*V**2*h**2 - 768*F**4*V + 192*F**3*V1*h**2 + 32*F**2*V*h**4 - 96*F**2*h**2 + h**6)/4
+symbolic x=0 derivative block, nonresonance, multiple-root identity: verified
