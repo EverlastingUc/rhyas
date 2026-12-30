@@ -44,7 +44,7 @@ Whenever an older note conflicts with the **14 October 2026 Mathematical Audit**
 | Constant-curvature R1 branch | **CONDITIONAL ALGEBRA** | No positive-$R$ root for $\alpha,\beta>0$; negative-$R$ needs $\alpha \ge 8\sqrt{2\beta}/3$ |
 | Regular-center $K$ series ($r^2$ term) | **CORRECTED** | $a_2^2 b_2$ coefficient is **$32$**, not $16$ |
 | Regular mass profile $m(r)=Mr^3/(r^3+a^3)$ | **ANSATZ ONLY** | Finite $\rho(0)$ and $K(0)$, not solved from vacuum/R1 equations |
-| BH → NST → STT → JAR → WH | **NOT ESTABLISHED** | No operational definitions, dynamics, or matching conditions |
+| BH → NST → STT → JAR → WH | **NOT ESTABLISHED** | Proposed operational definitions in R2-EASY-01; dynamics and matching still unproved |
 | SByZ entropy & mock theta count | **NOT ESTABLISHED** | Quotient count needs explicit state space; $I_{\text{NST}}=0 \not\Rightarrow \Omega=1$ |
 | Information conservation / no-signaling | **CONDITIONAL IDENTITY** | Unitary evolution preserves norm/spectrum; black-hole unitarity unproven |
 | Ever's Constant $E_E = G\hbar/c^5$ | **FAILS AS ASSIGNED** | Has units $T^2 = t_P^2$, **not** energy ($E_P = \sqrt{\hbar c^5/G}$) |
@@ -76,13 +76,14 @@ rhyas/
     ├── 02-relativity-gr-and-discretization.md      # SR, einbein action, spherical GR, corrected recurrence
     ├── 03-r1-rsf-and-black-hole-program.md         # χ, R², RSF, R1 equation, center expansion, NST/STT/JAR
     ├── 04-entropy-information-and-constants.md     # SByZ, Bekenstein-Hawking, unitarity, Ever's Constant
-    ├── 05-formula-catalog.md                       # Complete reconciled 59-formula reference
+    ├── 05-formula-catalog.md                       # 91 numbered formulas (legacy 59 plus R1/R2 additions)
     ├── 06-mathematical-audit-and-corrections.md    # Old vs. Audited ledger, failure modes, research contract
     ├── 07-faq-and-roadmap.md                       # Reconciled Q&A and minimum proof obligations
     ├── 08-r1-center-02-hard-checkpoint.md           # December local existence and recurrence audit
     ├── 09-research-status.md                      # Remaining work, source register, phase status
     ├── 10-r1-center-03-extra-hard-verdict.md       # Global continuation and negative stability result
-    └── 11-r2-design-01.md                         # New EsGB candidate and validation
+    ├── 11-r2-design-01.md                         # New EsGB candidate and validation
+    └── 12-r2-easy-01.md                           # Comparison, diagnostics, tests and literature
 ```
 
 ## Key Reference
@@ -92,3 +93,15 @@ rhyas/
 ## R2 research branch (31 December 2026)
 
 [R2-DESIGN-01](docs/11-r2-design-01.md) introduces a scalar–Gauss–Bonnet candidate after the R1 exact-action instability verdict. Its flat-background linear spectrum, exact constant-scalar GR branch, reduced equations, scalarization threshold, formal regular-centre recurrence, nonextremal horizon conditions and exact de Sitter example are documented and checked. Seven static IVP runs did not yield a nontrivial global regular black hole. Strong-field stability, dynamical NST/JAR and information preservation remain unproved. This is an adaptation of known EsGB theory, not a new established law. R1 results remain preserved.
+
+## R2 easy-tier checkpoint (31 December 2026)
+
+[R2-EASY-01](docs/12-r2-easy-01.md) completes all six maintenance tasks: formula catalog (91 numbered entries, original 59 retained), R1/R2 comparison, automated regression checks (18 local test methods passed), three reproducible diagnostic plots and raw samples, proposed operational NST/STT/JAR definitions, and a literature comparison. The definitions are test conventions, not derived transition dynamics. No previously unresolved physics goal is silently marked complete.
+
+To reproduce:
+
+```sh
+python -m pip install -r research/r2-easy-01/requirements.txt
+python research/r2-easy-01/test_research.py
+python research/r2-easy-01/plot_diagnostics.py
+```

@@ -1,4 +1,4 @@
-# 05 — Complete Reconciled 59-Formula Catalog
+# 05 — Reconciled Formula Catalog (91 entries)
 
 Consolidated from the **14 October 2026** `RHYAS_Formula_Catalog.docx` and `RHYAS_Complete_Research_Presentation_Final.pptx` (slides 26–45). Status labels preserve what is standard, conditional, corrected, or still open.
 
@@ -85,3 +85,44 @@ Consolidated from the **14 October 2026** `RHYAS_Formula_Catalog.docx` and `RHYA
 | 57 | NST, STT, JAR, WH sequence | $\text{BH}\to\text{NST}\to\text{STT}\to\text{JAR}\to\text{WH}$ | Conjectural diagram |
 | 58 | Density-matrix unitarity | $\rho_{n+1} = U_n\rho_n U_n^\dagger \implies \mathrm{Tr}\,\rho_{n+1}=\mathrm{Tr}\,\rho_n$ | Conditional identity |
 | 59 | Information-exchange label | $I_{\text{exchange}} = I_{A\to B} + I_{B\to A}$ | Definition only |
+
+## R1 post-audit and R2 candidate additions (60–91)
+
+The original 01–59 numbering remains unchanged. These additions are sourced from [R1-CENTER-03](10-r1-center-03-extra-hard-verdict.md) and [R2-DESIGN-01](11-r2-design-01.md), with operational diagnostic definitions from [R2-EASY-01](12-r2-easy-01.md). R1 F(K) and R2 f(phi) are different functions. Units c=hbar=1; for the explicitly noted R1 radial Hessian use ell_P=1. M is geometric mass (length), m is the scalar mass, g the quartic potential parameter, G_N Newton's constant, and G_B the Gauss–Bonnet invariant. The scalar V0,V1,F in centre/horizon rows refer to V(phi), V_phi(phi), f_phi(phi) evaluated at the corresponding field value.
+
+| # | Name | Formula | Status |
+| --- | --- | --- | --- |
+| 60 | R1 exact Ricci-flat trace | $2KF_K-2F=-2\alpha\beta\ell_P^6 K^2/(1+\beta\ell_P^4K)^2$ | Derived; exact nonzero-mass Schwarzschild excluded for nonzero alpha beta |
+| 61 | R1 equivalent quadratic terms | $\alpha\ell_P^2K=\alpha\ell_P^2\mathcal G_B+4\alpha\ell_P^2 R_{ab}R^{ab}-\alpha\ell_P^2R^2$ | 4D identity |
+| 62 | R1 massive pole masses | $m_0^2=1/(2\alpha\ell_P^2),\ m_2^2=-1/(4\alpha\ell_P^2)$ | Linear flat vacuum, nonzero alpha; ghost and tachyon obstruction |
+| 63 | R1 static Hessian rank factor | $N=1-12\beta X^2+8\beta Y^2-24\beta Z^2+4\beta W^2$ | Exact in Planck units, sectional convention of R1-CENTER-03 |
+| 64 | R2 action | $S=(16\pi G_N)^{-1}\int d^4x\sqrt{-g}[R-\tfrac12(\nabla\phi)^2-V(\phi)+f(\phi)\mathcal G_B]$ | Candidate, known EsGB class |
+| 65 | Gauss–Bonnet curvature | $\mathcal G_B=K-4R_{ab}R^{ab}+R^2$ | Geometric identity |
+| 66 | R2 coupling | $f(\phi)=\eta\ell_P^2(1-e^{-\phi^2/2}),\ f_\phi=\eta\ell_P^2\phi e^{-\phi^2/2}$ | Defined |
+| 67 | R2 coupling second derivative | $f_{\phi\phi}=\eta\ell_P^2(1-\phi^2)e^{-\phi^2/2}$ | Derived |
+| 68 | R2 potential | $V=\tfrac12m^2\phi^2+\tfrac14g\phi^4,\ V_\phi=m^2\phi+g\phi^3$ | Defined, m²,g nonnegative |
+| 69 | Scalar field equation | $\Box\phi=V_\phi-f_\phi\mathcal G_B$ | Euler equation |
+| 70 | Flat dispersion | $\omega_T^2=k^2,\ \omega_\phi^2=k^2+m^2$ | Linear at flat phi=0 only |
+| 71 | Schwarzschild invariants | $\mathcal G_B=K=48M^2/r^6$ | Exact on GR vacuum branch |
+| 72 | Curvature-triggered effective mass | $m_{\rm eff}^2=m^2-\eta\ell_P^2\mathcal G_B$ | Linearization at phi=0, not sufficient condition for instability |
+| 73 | Spectrum dimensionless parameters | $q=\eta\ell_P^2/M^2,\ \mu=mM,\ z=2M/r$ | Definitions |
+| 74 | Exterior scalar potential | $U_l=(1-2M/r)[l(l+1)/r^2+2M/r^3+m^2-48\eta\ell_P^2 M^2/r^6]$ | Linear scalar spectral equation on Schwarzschild |
+| 75 | Zero-mode equation | $-[(1-z)\psi_z]_z+4\mu^2\psi/z^4=3qz^2\psi$ | Static l=0, regular horizon and decaying infinity |
+| 76 | Sufficient scalar no-growth bound | $q\leq 1/3+4\mu^2/3$ | Sufficient, not exact onset |
+| 77 | First massless spectral onset | $q_{\rm crit}\simeq0.7256128493$ | Numerical, independent shooting and Galerkin |
+| 78 | Conditional massless onset scale | $M_{\rm crit}=\ell_P\sqrt{\eta/q_{\rm crit}},\ \chi_h=3q_{\rm crit}^2/(4\eta^2)$ | Schwarzschild onset only; not a universal NST threshold |
+| 79 | Static constraint denominator | $D=r-2(3B-1) f_\phi\phi',\ H=A'/A$ | Definitions in ordinary static patch |
+| 80 | Static metric constraint | $H=[1-B+r^2(B\phi'^2/4-V/2)]/(BD)$ | Solved where BD is nonzero |
+| 81 | R2 central curvature | $A=1+ar^2+\dots, B=1+br^2+\dots, \phi=p_0+cr^2+\dots;\ K(0)=12(a^2+b^2)$ | Necessary for even regular-centre expansion |
+| 82 | Centre leading equations | $-V_0/2+24bcF-3b=0;\ V_0/2-16acF+2a+b=0;\ -V_1+24abF+6c=0$ | Derived |
+| 83 | Centre ordinary branch equation | $t=1-8Fc;\ -3t^4/4+(3/4-FV_1)t^3+V_0^2 F^2t-V_0^2 F^2/3=0$ | Necessary for t nonzero |
+| 84 | Higher-centre recurrence determinant | $4n^2(2n+1)^2(t^2+64abF^2t-16b^2F^2)$ | Formal nondegenerate recurrence, convergence open |
+| 85 | Constant-scalar de Sitter condition | $V_1=2FV_0^2/3,\ A=B=1-V_0r^2/6,\ K=2V_0^2/3$ | Exact conditional constant-curvature example, V0 positive |
+| 86 | Necessary horizon constraint | $b_1(h+2F y_h)=1-h^2V_0/2$ | Nonextremal static horizon, h radius |
+| 87 | Zero-potential horizon slope | $2Fh^2y_h^2+h^3y_h+12F=0;\ h^4\geq96F^2$ | Necessary for ordinary real finite slope when F nonzero and V0=V1=0 |
+| 88 | Null expansions | $\theta_+=(2/r)l^a\nabla_a r,\ \theta_-=(2/r)n^a\nabla_a r$ | Geometric definition, l·n=-1 |
+| 89 | Misner–Sharp mass | $M_{\rm MS}=\tfrac r2(1-\nabla_a r\nabla^a r)=\tfrac r2(1+\tfrac{r^2}{2}\theta_+\theta_-)$ | Geometric definition in spherical symmetry, length units |
+| 90 | Curvature and scalar diagnostics | $\chi_K=\ell_P^4\lvert K\rvert,\ \chi_G=\ell_P^4\mathcal G_B,\ Q_\phi=\ell_P^2(\nabla\phi)^2$ | Diagnostics, no universal critical threshold |
+| 91 | Null Raychaudhuri | $d\theta/d\lambda=-\theta^2/2-\sigma_{ab}\sigma^{ab}-R_{ab}k^ak^b$ | Affine twist-free null congruence; under smooth defocusing, negative integrated null convergence is necessary |
+
+Rows 77–78 are linear exterior results; 81–87 are local/formal or conditional equations. No row proves a global regular black hole, NST, JAR, or quantum-information preservation.

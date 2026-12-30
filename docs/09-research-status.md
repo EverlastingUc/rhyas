@@ -111,3 +111,16 @@ See [full R2 research report](11-r2-design-01.md). R2 is an EsGB candidate with 
 - [ ] Invariant dynamical NST and STT/JAR evolution.
 - [ ] RHYAS primitive, SByZ microscopic entropy and information map.
 - [ ] Phenomenology, EFT validity, independent verification and observational tests.
+
+## R2-EASY-01 maintenance checkpoint (31 December 2026)
+
+[Completion report](12-r2-easy-01.md).
+
+- [x] R2 documentation and formula catalog expanded to 91 numbered entries.
+- [x] R1/R2 mathematical comparison.
+- [x] Automated reproducibility tests: 18 local test methods, all passing; previous failures preserved.
+- [x] Curvature, scalar field, metric, and spectral diagnostic figures with raw samples.
+- [x] Proposed operational definitions and acceptance tests for NST/STT/JAR, not dynamical laws.
+- [x] Research-literature comparison with source links and limits.
+
+Next tier remains open: extended parameter simulations, regular-centre convergence, further horizon validation, curvature/threshold relations and conditional observables. Global solution, curved-background stability, derived transition dynamics, quantum preservation and independent validation remain open.

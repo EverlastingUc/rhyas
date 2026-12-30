@@ -50,7 +50,7 @@ def invariant(r,B,H,Hp,Bp):
     W=(1-B)/r**2
     return 4*(X*X+2*Y*Y+2*Z*Z+W*W)
 
-def run(p0,eta,m2,g,r0=0.005,rmax=20.,rtol=1e-9):
+def run(p0,eta,m2,g,r0=0.005,rmax=20.,rtol=1e-9,*,profile=None):
     a,b,c,t=centre(p0,eta,m2,g)
     def quantities(r,state):
         B,p,y,_=state
@@ -73,6 +73,9 @@ def run(p0,eta,m2,g,r0=0.005,rmax=20.,rtol=1e-9):
     sol=solve_ivp(fun,(r0,rmax),start,rtol=rtol,atol=rtol*.01,max_step=.025,events=[B_event,D_event,cond_event])
     if len(sol.t)<1: raise RuntimeError("empty trajectory")
     vals=[quantities(r,z) for r,z in zip(sol.t,sol.y.T)]
+    if profile is not None:
+        # Record only accepted solver samples, without extrapolating past termination.
+        profile.extend(dict(r=float(r),B=float(z[0]),phi=float(z[1]),phi_prime=float(z[2]),A=float(np.exp(z[3])),K=float(v[3]),D_over_r=float(v[1]/r),scaled_cond=float(v[2])) for r,z,v in zip(sol.t,sol.y.T,vals))
     end=sol.y[:,-1]; last=vals[-1]; ev=next((n for n,e in zip(["B cutoff","constraint denominator cutoff","condition cutoff"],sol.t_events) if len(e)),None)
     return dict(p0=p0,eta=eta,m2=m2,g=g,r0=r0,rtol=rtol,centre=dict(a=a,b=b,c=c,t=t,K=12*(a*a+b*b)),end=ev or ("target" if sol.success else sol.message),r_end=float(sol.t[-1]),B_end=float(end[0]),phi_end=float(end[1]),A_end=float(np.exp(end[3])),phi_prime_end=float(end[2]),K_end=float(last[3]),K_sampled_max=float(max(v[3] for v in vals)),D_over_r=float(last[1]/sol.t[-1]),scaled_cond=float(last[2]),steps=len(sol.t))
 if __name__=="__main__":

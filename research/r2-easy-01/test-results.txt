@@ -1,0 +1,23 @@
+test_figure_artifacts (__main__.ArchiveChecks.test_figure_artifacts) ... ok
+test_profile_matches_archived_trial (__main__.ArchiveChecks.test_profile_matches_archived_trial) ... ok
+test_r1_archive_preserves_failures (__main__.ArchiveChecks.test_r1_archive_preserves_failures) ... ok
+test_r2_archive_case_count (__main__.ArchiveChecks.test_r2_archive_case_count) ... ok
+test_archived_mass_dependence (__main__.R2SpectrumChecks.test_archived_mass_dependence) ... ok
+test_massive_thresholds (__main__.R2SpectrumChecks.test_massive_thresholds) ... ok
+test_massless_mesh_convergence (__main__.R2SpectrumChecks.test_massless_mesh_convergence) ... ok
+test_massless_shooting (__main__.R2SpectrumChecks.test_massless_shooting) ... ok
+test_all_seven_archived_ivps (__main__.R2StaticChecks.test_all_seven_archived_ivps) ... ok
+test_centre_equations (__main__.R2StaticChecks.test_centre_equations) ... ok
+test_de_sitter_constant_scalar (__main__.R2StaticChecks.test_de_sitter_constant_scalar) ... ok
+test_r1_continuation (__main__.SymbolicChecks.test_r1_continuation) ... ok
+test_r1_exceptional (__main__.SymbolicChecks.test_r1_exceptional) ... ok
+test_r1_recurrence (__main__.SymbolicChecks.test_r1_recurrence) ... ok
+test_r1_series (__main__.SymbolicChecks.test_r1_series) ... ok
+test_r1_symbolic (__main__.SymbolicChecks.test_r1_symbolic) ... ok
+test_r1_tensor (__main__.SymbolicChecks.test_r1_tensor) ... ok
+test_r2_symbolic (__main__.SymbolicChecks.test_r2_symbolic) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 19.062s
+
+OK

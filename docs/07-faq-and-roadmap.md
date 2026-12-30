@@ -56,3 +56,7 @@ Read [the global and stability verdict](10-r1-center-03-extra-hard-verdict.md). 
 ## 5. R2 design checkpoint (31 December 2026)
 
 [R2-DESIGN-01](11-r2-design-01.md) defines a scalar–Gauss–Bonnet alternative and resolves the specific extra flat spin-2 pole of R1 on the selected vacuum. A numerical scalarization onset is not a dynamical NST. The next proof obligations are formal-centre convergence, a global regular black-hole solution (or horizon-penetrating collapse), curved-background hyperbolicity and stability, and only then a derived transition and quantum information model. The constant-scalar singular GR branch remains among R2's solutions.
+
+## 6. R2 easy tier
+
+[Operational labels and regression checkpoint](12-r2-easy-01.md) now specify covariant sphere diagnostics, proposed detection/transition criteria and falsifiable evidence gates. A numerical curvature crossing, local negative effective scalar mass or static solver cutoff does not demonstrate NST. Proposed definitions are not proof obligation 7's requested dynamical derivation. The six maintenance tasks are complete; the medium research tier is next.

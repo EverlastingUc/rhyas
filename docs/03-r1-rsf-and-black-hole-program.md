@@ -86,3 +86,7 @@ The [Extra Hard checkpoint](10-r1-center-03-extra-hard-verdict.md) derives a non
 ## 10. Successor candidate R2
 
 [Read R2-DESIGN-01](11-r2-design-01.md). R2 uses a canonical scalar coupled to the four-dimensional Gauss–Bonnet invariant rather than the R1 rational function of Kretschmann curvature. This is a separate candidate, not a retroactive correction to R1 or proof of NST/JAR.
+
+## 11. Operational diagnostic specification
+
+[R2-EASY-01](12-r2-easy-01.md) defines candidate detection flags and invariant local trapped/anti-trapped sphere diagnostics. They are proposed operational conventions only. No universal chi threshold or BH-to-WH continuation is derived.
