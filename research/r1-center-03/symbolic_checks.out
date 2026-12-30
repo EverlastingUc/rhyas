@@ -1,0 +1,12 @@
+Ricci-flat trace: -2*K**2*alpha*beta*ell**6/(K*beta*ell**4 + 1)**2
+Hessian det in sectional variables: 128*alpha**2*(-16*X**2*beta - 32*Z**2*beta + beta*(4*W**2 + 4*X**2 + 8*Y**2 + 8*Z**2) + 1)/(beta*(4*W**2 + 4*X**2 + 8*Y**2 + 8*Z**2) + 1)**5
+mass squared spin0: 1/(2*alpha*ell**2) spin2: -1/(4*alpha*ell**2)
+X at simple horizon: (3*a2*bh + ah*b2)/(4*ah)
+exact K^2 source E_A on Schwarzschild: 1152*M**3*alpha*beta*(-67*M + 32*r)/(r**9*(-2*M + r))
+exact K^2 source E_B on Schwarzschild: -1152*M**3*alpha*beta*(-11*M + 4*r)/(r**9*(-2*M + r))
+leading residuals: 36864*M**3*alpha*beta -4608*M**3*alpha*beta
+metric particular coefficients at r^-9: {da: -1024*M**3*alpha*beta, db: -4608*M**3*alpha*beta}
+leading r^-11 trace cancellation verified
+order-reduced A correction: -128*M**3*alpha*beta*(-11*M + 8*r)/r**10
+order-reduced B correction: -128*M**3*alpha*beta*(-67*M + 36*r)/r**10
+formal photon-sphere shift: 2816*alpha*beta/(6561*M**5) shadow fractional shift: 832*alpha*beta/(19683*M**6) simple root shift: 5*alpha*beta/(4*M**5)

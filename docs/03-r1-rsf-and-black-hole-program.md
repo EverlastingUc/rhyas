@@ -78,3 +78,7 @@ $$G^t_t = 3b_2 + 5b_4 r^2 + O(r^4), \qquad G^r_r = 2a_2 + b_2 + (4a_4 + 2a_2 b_2
 ## 8. December 2026 local R1 result
 
 [R1-CENTER-02](08-r1-center-02-hard-checkpoint.md) derives the full generic regular-centre recurrence and proves local analyticity under its nondegeneracy conditions. It also checks covariant/reduced equations and angular conservation and analyzes the exceptional surface. The global black-hole/NST statement remains unestablished.
+
+## 9. R1-CENTER-03 viability result
+
+The [Extra Hard checkpoint](10-r1-center-03-extra-hard-verdict.md) derives a nonzero Ricci-flat trace, the exact static highest-jet rank factor, conditional order-reduced exterior corrections, a numerical continuation audit, and the flat-background ghost/tachyon obstruction. This supersedes any suggestion that local regularity alone makes R1 physically viable. No global R1 black hole or dynamical NST has been established.

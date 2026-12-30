@@ -48,3 +48,7 @@
 - **"Tesla scalar waves" as FTL information channel:** **NOT ESTABLISHED PHYSICS.** Lacks accepted empirical evidence and standard mathematical formulation; cannot support $V_E > c$.
 - **Entanglement as FTL messaging:** **FALSE** under standard quantum mechanics (no-signaling).
 - **Exact $d/0 = \infty$:** **FALSE** in real arithmetic (undefined; only $\lim_{\Delta t \to 0^+} d/\Delta t = +\infty$ holds).
+
+## 6. Conditional R1 Wald entropy
+
+[R1-CENTER-03](10-r1-center-03-extra-hard-verdict.md) derives S_Wald = k_B Area/(4 ell_P²) [1-4 F_K(K_h) X_h] for a stationary spherical bifurcate Killing horizon in the candidate R1 theory. This is a geometric formula conditional on a suitable solution, not a microscopic SByZ entropy or a unitary JAR transition. No such global regular R1 horizon or physical quantum state space has been established.

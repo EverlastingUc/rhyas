@@ -60,12 +60,17 @@ Whenever an older note conflicts with the **14 October 2026 Mathematical Audit**
 - Global regular black-hole solution, Schwarzschild exterior, NST and JAR remain open.
 - [Current research status, source register and difficulty checklist](docs/09-research-status.md).
 
+## December 30, 2026 — Extra Hard R1 viability audit
+
+[R1-CENTER-03](docs/10-r1-center-03-extra-hard-verdict.md) records a decisive negative result: under the ordinary local classical dynamics the exact rational R1 action has a spin-2 ghost for every nonzero real alpha and a tachyonic mode for either sign. Exact nonzero-mass Schwarzschild also fails its vacuum trace equation when alpha beta is nonzero. The regular-centre numerical scan found no nontrivial global solution; 26 runs (including controls, refinements and failed attempts) and the symbolic derivations are preserved. A conditional order-reduced exterior and stationary Wald entropy expression were derived. NST, JAR, global regularity, and physical RHYAS remain unestablished. The research direction needs an explicit revised model or a justified EFT scope.
+
 ## Repository Structure
 
 ```text
 rhyas/
 ├── README.md                                       # Master synthesis & verdict table
-├── research/r1-center-02/                         # Reproducible symbolic and numerical calculation scripts + outputs
+├── research/r1-center-02/                         # Local recurrence and convergence scripts + outputs
+├── research/r1-center-03/                         # Global IVP scan, viability and exterior checks
 └── docs/
     ├── 01-foundations-and-history.md               # RHYAS, Eilen, collisions, stars, paradoxes, Quatratium
     ├── 02-relativity-gr-and-discretization.md      # SR, einbein action, spherical GR, corrected recurrence
@@ -75,7 +80,8 @@ rhyas/
     ├── 06-mathematical-audit-and-corrections.md    # Old vs. Audited ledger, failure modes, research contract
     ├── 07-faq-and-roadmap.md                       # Reconciled Q&A and minimum proof obligations
     ├── 08-r1-center-02-hard-checkpoint.md           # December local existence and recurrence audit
-    └── 09-research-status.md                      # Remaining work, source register, phase status
+    ├── 09-research-status.md                      # Remaining work, source register, phase status
+    └── 10-r1-center-03-extra-hard-verdict.md       # Global continuation and negative stability result
 ```
 
 ## Key Reference

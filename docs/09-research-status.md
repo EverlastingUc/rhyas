@@ -77,3 +77,20 @@ See docs/08 for metric and curvature sign, units, dimensions, boundary variation
 - [ ] Falsifiable predictions, comparison with measurements, external reproduction and independent expert review.
 
 No claim of a validated theory or of a singularity-free physical black hole follows from the local results.
+
+## Extra Hard checkpoint update (R1-CENTER-03)
+
+[Full report and verification](10-r1-center-03-extra-hard-verdict.md). The scope is expanded but the phase is not a completed positive theory result.
+
+- [x] Exact Schwarzschild vacuum matching obstruction derived for alpha beta != 0; formal order-reduced exterior correction derived.
+- [x] All-radius static highest-jet degeneracy condition derived.
+- [x] Regular-centre numerical IVP scan executed (26 runs including controls, repeats and 4 recorded numerical failures); no nontrivial global solution.
+- [x] Conditional horizon regularity limits and Wald entropy expression computed.
+- [x] Analytic stability verdict: ordinary exact R1 fails the ghost/tachyon-free requirement for every nonzero alpha.
+- [x] Static linearized asymptotically flat regular-centre obstruction under differentiable falloff; nonperturbative solutions not ruled out.
+- [x] Conditional leading photon-sphere and shadow shifts on the order-reduced exterior computed.
+- [ ] Full nonlinear center-to-exterior solution and geodesic completeness, including exceptional and horizon continuation.
+- [ ] Dynamical NST, independent RHYAS primitive, STT/JAR dynamics, microscopic entropy and quantum information.
+- [ ] Revised physically viable action or justified EFT interpretation, independent peer verification and empirical testing.
+
+The mathematical conclusions include a failure of the intended physical R1 stability gate, not a proof for or against singularities in all gravitational models.

@@ -48,3 +48,7 @@ No. Standard quantum mechanics satisfies the no-signaling theorem, and "Tesla sc
 ## 3. Current checkpoint (30 December 2026)
 
 Obligations 2–4 have been addressed **locally within the static spherical candidate R1 model**, with the nondegeneracy assumptions in [R1-CENTER-02](08-r1-center-02-hard-checkpoint.md). Obligations 5–8 and the fundamental RHYAS definition remain open. The R1 result is not a global black-hole solution. See [current checklist](09-research-status.md).
+
+## 4. Extra Hard checkpoint R1-CENTER-03
+
+Read [the global and stability verdict](10-r1-center-03-extra-hard-verdict.md). The exact R1 action fails the requested ordinary ghost/tachyon-free linear stability criterion. Global centre-to-exterior matching is unresolved, despite a finite numerical scan and a conditional order-reduced exterior result. A revised or explicitly limited model is needed before claiming a physically viable NST/JAR mechanism.
