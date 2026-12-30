@@ -1,0 +1,79 @@
+# Research status and source register — 2026-12-30
+
+Authority order: the December R1-CENTER-02 checkpoint supersedes the November R1-CENTER-01 numerical example and extends its local analysis; the October mathematical audit supersedes older conflicting assertions; early archives remain useful for history. Duplicate copies with the same title family are not counted as additional research achievements. This register references the principal document families identified in the research archive, not a claim that each uploaded copy was independently audited. The complete 1.22-million-character dossier is a research archive, not a verified proof.
+
+| Source family | Scope / present use |
+|---|---|
+| RHYAS_Complete_Research_and_Mathematical_Audit / RHYAS_Formula_Catalog / RHYAS_Complete_Research_Presentation_Final | October reconciled audit and formula reference, represented in docs/05 and docs/06 |
+| RHYAS_Detailed_Research_Status_14_Oct_2026 / RHYAS_COMPLETE_STEP_BY_STEP_CALCULATIONS | Baseline status and calculation notebook; historical status |
+| RHYAS_COMPLETE_MASTER_RESEARCH_DOSSIER_1M_PLUS | Broad master archive; repeated audit templates do not imply results |
+| RHYAS_Master_AZ_NotebookLM | Concepts, candidate models and historical definitions |
+| RHYAS_Grand_R1_NST_Derivation / RHYAS Black Hole NST Derivation | Earlier R1 derivation and failure modes |
+| RHYAS_NST_Consolidated_Research_Notes | Working black-hole baseline |
+| RHYAS_R1_CENTER_01_DERIVATION | November local recurrence and special branch work; numerical correction in docs/08 |
+| Rhyas_Complete_Research_Dump / Rhyas_Complete_Current_Discussion / 03_RHYAS_Archive | Foundations and chronology |
+| Rhyas_SByZ_Entropy_Research_Notes / Rhyas_NST_STT_JAR_Transition | Conjectural entropy and transition programme |
+| Everlasting_Theory_Notes / rhyas_questions_and_answers | Related concepts, constants, and earlier study guide |
+| Everlasting_Project_Portfolio | Project scope, not mathematical verification |
+
+## Glossary and open questions
+
+- RHYAS: proposed discrete transition framework. Its primitive, invariant scale and unique physical law are open.
+- RHYAS Clicks / R-infinity: proposed increments and limiting scale, not derived.
+- Eilen: proposed observer-dependent representation of underlying transitions; operational definition remains open.
+- RSF: rational curvature correction F(K); bounded F does not imply bounded K.
+- R1: continuum candidate metric action with integrand R+F(K), not a derivation from fundamental RHYAS.
+- K: Kretschmann scalar (length^-4). chi=ell_P^4 K is dimensionless.
+- NST: proposed near-singularity transition; trigger/radius unestablished.
+- STT: proposed space-time tear/transition; dynamics and precise definition open.
+- JAR: proposed transition state/mechanism; dynamics and matching open.
+- SByZ: candidate microscopic transition-state counting/entropy framework; state set and equivalence relation unknown.
+- Ever's Constant, Ever's Speed Limit, Quatratium: independent open questions, not established laws.
+
+## Current R1 conventions and limits
+
+See docs/08 for metric and curvature sign, units, dimensions, boundary variations, and parameter domain. In SI, R and F have units length^-2; K length^-4; ell_P length; alpha,beta dimensionless; EH prefactor c³/(16pi G) when x^0 has length units. F→0 as alpha→0 restores Einstein-Hilbert. At low curvature F=alpha ell_P² K+O(K²); this expansion is only valid for |beta ell_P^4 K|<1. The candidate action does not guarantee a Schwarzschild global limit; matching to it is an explicit Extra Hard obligation. beta=0 makes F linear in K and removes the rational pole; with alpha≠0 the generic centre recurrence above remains nondegenerate, although physical viability is open. The finite constant-curvature branch is not Schwarzschild.
+
+## Difficulty checklist
+
+### Easy — research organization
+
+- [x] Source families and version precedence recorded.
+- [x] Glossary reconciled.
+- [x] Unresolved foundation/transition/entropy questions listed.
+- [x] Units, assumptions and sign conventions documented.
+- [x] November checkpoint's results and subsequent corrections integrated in the current repository.
+
+### Medium — calculation preparation
+
+- [x] R1 assumptions and compactly supported variation stated.
+- [x] GR, weak curvature and beta=0 limits documented; asymptotically flat matching remains a global test.
+- [x] Centre equations recorded in reproducible notation.
+- [x] Special constant-curvature and exceptional cases examined.
+- [x] Exact symbolic calculation scripts and numerical tensor checker included.
+- [x] Centre recurrence independently recomputed and old numerical example corrected.
+- [x] Research status and next work reconciled.
+
+### Hard — R1 local mathematics (addressed in docs/08)
+
+- [x] Independent verification of the first two centre recurrence matrices and exact coefficients.
+- [x] General exceptional locus compatibility through two orders, with exact exclusion at alpha=beta=1 and an explicit counterexample to general exclusion.
+- [x] Next and all generic recurrence orders.
+- [x] Covariant vs. reduced field equations compared analytically and numerically.
+- [x] Angular equation and conservation identity checked.
+- [x] Generic local series convergence established under stated nondegeneracy assumptions.
+- [ ] Residual open case: all-order classification/convergence of other exceptional branches (special degenerate continuation, if needed for global solution).
+
+### Extra Hard — open
+
+- [ ] Global nontrivial regular black-hole boundary-value solution.
+- [ ] Horizon continuation, matching to asymptotically Schwarzschild exterior, and mass relation.
+- [ ] Finite curvature throughout, geodesic regularity, and singularity resolution verdict.
+- [ ] Dynamic NST trigger/radius and maximum curvature, if a suitable branch exists.
+- [ ] Perturbative stability, ghost/pole checks, viable parameter domain and well-posedness.
+- [ ] Fundamental definition of one RHYAS and invariant normalization.
+- [ ] NST/STT/JAR physical state space and transition dynamics, possible white-hole continuation.
+- [ ] SByZ state counting, entropy, information, and quantum evolution.
+- [ ] Falsifiable predictions, comparison with measurements, external reproduction and independent expert review.
+
+No claim of a validated theory or of a singularity-free physical black hole follows from the local results.

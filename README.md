@@ -21,6 +21,8 @@ This repository consolidates, cross-checks, and reconciles **9 source documents*
 | **Research Dump** | `Rhyas_Complete_Research_Dump (1).txt` | Early Eilen concept, collisions, stars, SR/GR notes, Cosmo Branches |
 | **Study Guide** | `rhyas_questions_and_answers.txt` | Reconciled in `docs/07-faq-and-roadmap.md` to remove overclaims |
 
+For the December 30 local existence theorem and corrected higher-order coefficients, see [R1-CENTER-02](docs/08-r1-center-02-hard-checkpoint.md). The latest checkpoint supersedes conflicting earlier R1 calculations, while retaining the prior audit history.
+
 Whenever an older note conflicts with the **14 October 2026 Mathematical Audit**, the audited correction takes precedence and the discrepancy is preserved in [`docs/06-mathematical-audit-and-corrections.md`](docs/06-mathematical-audit-and-corrections.md).
 
 ---
@@ -50,11 +52,20 @@ Whenever an older note conflicts with the **14 October 2026 Mathematical Audit**
 
 ---
 
+## December 30, 2026 — local R1 status
+
+- All positive-order generic regular-centre recurrence matrices derived; exact numerical coefficients corrected and checked through metric order r^10.
+- General exceptional-surface compatibility through two orders; exact special-parameter exclusion and explicit regular AdS counterexample to a universal exclusion.
+- Covariant/reduced variation and angular conservation checked; local analyticity follows for nondegenerate centres by the Briot–Bouquet theorem.
+- Global regular black-hole solution, Schwarzschild exterior, NST and JAR remain open.
+- [Current research status, source register and difficulty checklist](docs/09-research-status.md).
+
 ## Repository Structure
 
 ```text
 rhyas/
 ├── README.md                                       # Master synthesis & verdict table
+├── research/r1-center-02/                         # Reproducible symbolic and numerical calculation scripts + outputs
 └── docs/
     ├── 01-foundations-and-history.md               # RHYAS, Eilen, collisions, stars, paradoxes, Quatratium
     ├── 02-relativity-gr-and-discretization.md      # SR, einbein action, spherical GR, corrected recurrence
@@ -62,7 +73,9 @@ rhyas/
     ├── 04-entropy-information-and-constants.md     # SByZ, Bekenstein-Hawking, unitarity, Ever's Constant
     ├── 05-formula-catalog.md                       # Complete reconciled 59-formula reference
     ├── 06-mathematical-audit-and-corrections.md    # Old vs. Audited ledger, failure modes, research contract
-    └── 07-faq-and-roadmap.md                       # Reconciled Q&A + 8 proof obligations & 20-step R1 path
+    ├── 07-faq-and-roadmap.md                       # Reconciled Q&A and minimum proof obligations
+    ├── 08-r1-center-02-hard-checkpoint.md           # December local existence and recurrence audit
+    └── 09-research-status.md                      # Remaining work, source register, phase status
 ```
 
 ## Key Reference

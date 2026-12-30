@@ -74,3 +74,7 @@ $$G^t_t = 3b_2 + 5b_4 r^2 + O(r^4), \qquad G^r_r = 2a_2 + b_2 + (4a_4 + 2a_2 b_2
 
 - **Mass-profile ansatz:** $m(r) = M r^3 / (r^3 + a^3)$ gives $\rho(r) = \frac{3Ma^3}{4\pi(r^3+a^3)^2}$ with $\rho(0) = \frac{3M}{4\pi a^3} < \infty$. This proves finite central density is kinematically constructible; it does **not** prove R1 or vacuum GR dynamically produces it.
 - **Proposed sequence** $\text{BH} \to \text{NST} \to \text{STT} \to \text{JAR} \to \text{WH}$: **NOT ESTABLISHED.** State variables, transition criteria, matching surfaces, and equations of motion are not supplied.
+
+## 8. December 2026 local R1 result
+
+[R1-CENTER-02](08-r1-center-02-hard-checkpoint.md) derives the full generic regular-centre recurrence and proves local analyticity under its nondegeneracy conditions. It also checks covariant/reduced equations and angular conservation and analyzes the exceptional surface. The global black-hole/NST statement remains unestablished.

@@ -36,3 +36,7 @@
 - Preserve negative results and failed routes permanently (e.g., discrete EH $\neq$ NST; $R^2$ has no effect on Schwarzschild).
 - Every equation must record assumptions, sign conventions, units, domain, and boundary treatment.
 - Proceed quickly, **but never faster than the mathematics**.
+
+## 4. December 30 correction to R1-CENTER-01
+
+The November regular-centre data at alpha=beta=1, u=v=-0.1 had incorrect sixth-order metric coefficients. The independent x=r² variation gives a6=-1834002371101/1800487500000000 and b6=-3181386161927/600162500000000 in Planck units. The former values leave a nonzero fourth-order Euler residual of about 0.03. See [R1-CENTER-02](08-r1-center-02-hard-checkpoint.md) for proof, all-order determinant, exceptional analysis, convergence argument and reproducing scripts.

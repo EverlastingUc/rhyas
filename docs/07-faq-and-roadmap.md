@@ -44,3 +44,7 @@ No. Standard quantum mechanics satisfies the no-signaling theorem, and "Tesla sc
 6. Prove curvature invariants ($R, K$) stay finite throughout, and verify horizon regularity, stability, and absence of poles/ghosts.
 7. Define NST, STT, and JAR operationally and derive their transition conditions dynamically.
 8. Specify Hilbert/state spaces, evolution map, SByZ equivalence relation, and a calculable microscopic degeneracy $\Omega_{\text{SByZ}}$ for any entropy/information claim.
+
+## 3. Current checkpoint (30 December 2026)
+
+Obligations 2–4 have been addressed **locally within the static spherical candidate R1 model**, with the nondegeneracy assumptions in [R1-CENTER-02](08-r1-center-02-hard-checkpoint.md). Obligations 5–8 and the fundamental RHYAS definition remain open. The R1 result is not a global black-hole solution. See [current checklist](09-research-status.md).
